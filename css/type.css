@@ -1,0 +1,120 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(201, 221, 232);
+   height: 80rem;
+}
+.box2 {
+   position: relative;
+  width: 50rem;
+     height:100%;
+    top: 0;
+    margin: 0 auto;
+}
+.top{
+    position: absolute;
+    width: 100%;
+    height: 30%;
+}
+.top img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.top::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(79, 188, 205,0.8) 0%,
+        rgba(79, 188, 205, 0.4) 40%,
+        rgba(30, 180, 200, 0) 100%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+#t2,#t3{
+      font-size: 1.5rem;
+     color: rgb(173, 220, 225);
+     text-shadow: 0 0 10px rgb(54, 86, 89);
+left: 3%;
+    text-align: left;
+}
+#t1{
+    left: 3%;
+    top: 3%;
+    text-align: left;
+}
+#t2{
+    top: 45%;
+}
+#t3{
+    top: 55%;
+}
+.lan{
+    position: absolute;
+    top: 30%;
+    width: 100%;
+     background-color: rgb(79, 188, 205);
+    height: calc(70% / 3);
+    pointer-events: none;
+        border: 2px solid rgb(173, 220, 225);
+}
+.lan img,
+.lan h2,
+.lan .text2,
+.lan h6,
+.lan p {
+    pointer-events: auto;
+}
+.lan img{
+      position: absolute;
+    height: 100%;
+    width: 50%;
+    left: 0;
+    background-color: rgb(173, 220, 225);
+}
+.lan h2{
+    top: 0;
+    right: -19%;
+    color: rgb(8, 132, 157);
+}
+#lan1{
+    top: 30%;
+}
+#lan2{
+    top: calc(30% + 70% / 3);
+}
+#lan3{
+    top: calc(30% + 70% / 3 * 2);
+}
+.text2{
+    position: absolute;
+    height: 60%;
+    width: 48%;
+    right: 0%;
+    top: 30%;
+}
+.btn2 {
+   position: absolute;
+  background-color: rgb(202, 209, 215, 0);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+width: 25rem;
+height: 5%;
+left: 50%;
+bottom: 0;
+z-index: 100;
+pointer-events: auto;
+}
+.btn2:hover {
+  background-color: rgb(202, 209, 215, 0.5);
+  transform: scale(1.05);
+}

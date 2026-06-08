@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 249, 234);
+    height: 200rem;
+}
+.box3 {
+    position: relative;
+    width: 50rem;
+    height: 100%;
+    top: 0;
+    margin: 0 auto;
+}
+.title2{
+    position: absolute;
+    width: 100%;
+    height: calc(92% / 4);
+}
+.title2 .box4 {
+    bottom: 0;
+    height: 80%;
+}
+.title2 h3{
+    position: absolute;
+     top: 2rem;
+    font-size: 4.3rem;
+     color: rgb(184, 165, 137);
+}
+#ph4{
+    top: 2rem;
+    font-size: 5rem;
+    color: rgb(137, 116, 84);
+}
+#t4t1{
+    top: 5%;
+}
+#t4t2{
+    top: calc(5% + 92% / 4 * 1);
+}
+#t4t3{
+    top: calc(5% + 92% / 4 * 2);
+}
+#t4t4{
+    top: calc(5% + 92% / 4 * 3);
+}
+.btn4 {
+    position: absolute;
+    background-color: rgb(202, 209, 215, 0);
+     color: rgb(78, 65, 47);
+    border: none;
+    border-radius: 8px;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 50rem;
+    height: 3%;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+}
+.btn4:hover {
+    background-color: rgba(215, 212, 202, 0.5);
+    transform: scale(1.05);
+}

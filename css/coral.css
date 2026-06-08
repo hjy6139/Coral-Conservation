@@ -1,0 +1,198 @@
+.coral {
+    position: absolute;
+    z-index: 10;
+    bottom: 0;
+    height: 150vh;
+    width: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+#stone {
+    position: absolute;
+    height: 150vh;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 3;
+}
+/* 鼠标触碰效果 */
+.type1,
+.type2,
+.type3,
+.type4,
+.type5 {
+    position: absolute;
+    transition: all 0.3s ease;
+    pointer-events: auto;
+    cursor: pointer;
+}
+.type1:hover,
+.type2:hover,
+.type3:hover,
+.type4:hover,
+.type5:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 1)) drop-shadow(0 0 24px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 40px rgba(120, 220, 255, 0.8));
+    z-index: 99;
+}
+/* 珊瑚们 */
+#c1 {
+    position: absolute;
+    top: 3%;
+    left: 18.5%;
+    z-index: 11;
+    width: 40%;
+    height: 35%;
+}
+#c2 {
+    position: absolute;
+    top: 29%;
+    left: 31%;
+    z-index: 12;
+    width: 12%;
+    height: 8%;
+}
+#c3 {
+    position: absolute;
+    top: 35%;
+    left: 45%;
+    z-index: 33;
+    width: 10%;
+    height: 8%;
+}
+#c4 {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    z-index: 8;
+    width: 20%;
+    height: 30%;
+}
+#c5 {
+    position: absolute;
+    top: 27%;
+    left: 18%;
+    z-index: 35;
+    width: 15%;
+    height: 12%;
+}
+#c6 {
+    position: absolute;
+    top: 35%;
+    left: 55%;
+    z-index: 16;
+    width: 15%;
+    height: 15%;
+}
+#c7 {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    z-index: 9;
+    width: 20%;
+    height: 10%;
+}
+#c8 {
+    position: absolute;
+    top: 23%;
+    left: 58%;
+    z-index: 8;
+    width: 10%;
+    height: 10%;
+}
+#c9 {
+    position: absolute;
+    top: 40%;
+    left: 28%;
+    z-index: 19;
+    width: 10%;
+    height: 11%;
+}
+#c10 {
+    position: absolute;
+    top: 45%;
+    left: 52%;
+    z-index: 20;
+    width: 12%;
+    height: 6%;
+}
+#c11 {
+    position: absolute;
+    top: 38%;
+    left: 66%;
+    z-index: 21;
+    width: 17%;
+    height: 13%;
+}
+#c12 {
+    position: absolute;
+    top: 50%;
+    left: -3%;
+    z-index: 22;
+    width: 30%;
+    height: 30%;
+}
+#c13 {
+    position: absolute;
+    top: 73%;
+    left: 5%;
+    z-index: 23;
+    width: 15%;
+    height: 15%;
+}
+#c14 {
+    position: absolute;
+    top: 60%;
+    left: 40%;
+    z-index: 34;
+    width: 20%;
+    height: 15%;
+}
+#c15 {
+    position: absolute;
+    top: 63%;
+    left: 18%;
+    z-index: 25;
+    width: 17%;
+    height: 12%;
+}
+#c16 {
+    position: absolute;
+    top: 70%;
+    left: 16%;
+    z-index: 26;
+    width: 40%;
+    height: 20%;
+}
+#c17 {
+    position: absolute;
+    top: 63%;
+    left: 58%;
+    z-index: 27;
+    width: 40%;
+    height: 20%;
+}
+#c18 {
+    position: absolute;
+    top: 86%;
+    left: 80%;
+    z-index: 28;
+    width: 16%;
+    height: 14%;
+}
+#c19 {
+    position: absolute;
+    top: 80%;
+    left: 8%;
+    z-index: 29;
+    width: 8%;
+    height: 6%;
+}
+#c20 {
+    position: absolute;
+    top: 88%;
+    left: 5%;
+    z-index: 20;
+    width: 20%;
+    height: 10%;
+}

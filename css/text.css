@@ -1,0 +1,64 @@
+/* 全局文字 */
+* {
+    margin: 0;
+    padding: 0;
+    /* 文字样式 */
+    color: rgb(255, 255, 255);
+}
+html {
+    font-size: 16px;
+}
+h1 {
+    z-index: 10;
+    font-size: 7rem;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: 30%;
+}
+h2 {
+    z-index: 10;
+    font-size: 3.5rem;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: 50%;
+}
+h3{
+    z-index: 10;
+    font-size: 2.5rem;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: 50%;
+}
+h4{
+    z-index: 10;
+    font-size: 2rem;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+    top: 50%;
+}
+h6{
+    z-index: 10;
+     line-height: 40px;
+    font-size: 1.3rem;
+    text-align: left;
+    width: 100%;
+     color: rgb(173, 220, 225);
+     
+}
+p {
+    font-size: 1.5rem;
+    width: 100%;
+    white-space: normal;
+    line-height: 2;
+    text-align: left;
+    font-weight: bold;
+}
+.s {
+    font-size: 1.1rem;
+    color: rgb(244, 249, 255);
+    text-shadow: 0 0 15px rgb(255, 255, 255);
+}

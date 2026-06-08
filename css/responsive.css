@@ -1,0 +1,174 @@
+/* 响应式布局 */
+/* 平板 */
+@media screen and (max-width:1200px) {
+/* index */
+    html {
+        font-size: 15px;
+    }
+    h1 {
+        font-size: 6.5rem;
+    }
+    h2 {
+        font-size: 3rem;
+    }
+    .box {
+        width: 45rem;
+    }
+      .btn{
+    width: 45rem;
+}
+    /* type */
+     .box2 {
+        width: 45rem;
+    }
+    .btn2{
+    width: 22rem;
+    right: 0;
+}
+  .text2 {
+        top: 22%;
+         width: 46%;
+         right: 2%;
+    }
+    .lan h2{
+    right: -18.5%;
+}
+h6{
+    font-size: 1.2rem;
+}
+    /* p3 */
+.box3{
+    width: 45rem;
+}
+    .btn3{
+    width: 45rem;
+}
+    .btn4{
+    width: 45rem;
+}
+.pp2{
+    top: 30%;
+}
+#y2{
+    top: 50%;
+    width: 50%;
+    height: 60%;
+}
+/* p4 */
+#ph4{
+    top: 3rem;
+    font-size: 4rem;
+}
+.title2 h3{
+    top: 2.4rem;
+    font-size: 3.8rem;
+}
+.boxf{
+    width: 45rem;
+}
+.boxf img{
+    height: 20rem;
+    bottom: 0;
+}
+}
+/* 手机 */
+@media screen and (max-width:768px) {
+/* index */
+    html {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 5rem;
+        top: 20%;
+    }
+    h2 {
+        font-size: 2.5rem;
+        top: 40%;
+    }
+    .box {
+        width: 100%;
+    }
+    .btn{
+    width: 100%;
+    bottom: 0;
+    height: 3%;
+}
+/* type */
+.box2{
+    width: 100%;
+}
+    .top{
+        height: 25%;
+    }
+    .lan{
+        top: 25%;
+        height: 25%;
+    }
+    #lan1{
+    top: 25%;
+}
+#lan2{
+    top: calc(25% + 25%);
+}
+#lan3{
+    top: calc(25% + 25% * 2);
+}
+.lan h2{
+    right: -20%;
+}
+    .text2 {
+        top: 17%;
+    }
+    .text2 h6 {
+        line-height: 28px;
+    }
+.btn2{
+    width: 50%;
+    bottom: 0;
+    height: 3%;
+    right: 0;
+}
+/* p3 */
+.box3{
+    width: 100%;
+}
+.btn3{
+    width: 100%;
+    bottom: 0;
+    height: 3%;
+}
+.btn4{
+    width: 100%;
+    bottom: 0;
+    height: 3%;
+}
+.pp2{
+    top: 30%;
+}
+#y1{
+    width: 55%;
+}
+#y2{
+    top: 50%;
+    width: 55%;
+    height: 60%;
+}
+#y3{
+    width: 85%;
+}
+#y4{
+    height: 45%;
+}
+/* p4 */
+#ph4{
+    top: 4rem;
+    font-size: 2.6rem;
+}
+.title2 h3{
+    top: 2.2rem;
+    font-size: 2.5rem;
+}
+.boxf{
+    width: 100%;
+}
+}

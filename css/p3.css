@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 249, 234);
+    height: 200rem;
+}
+.box3 {
+    position: relative;
+    width: 50rem;
+    height: 100%;
+    top: 0;
+    margin: 0 auto;
+    
+}
+.box3 > img {
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.title {
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    height: calc(95% / 7);
+    z-index: 2;
+
+}
+#h1,
+#h2,
+.pp {
+    color: rgb(137, 116, 84);
+     text-align: left;
+}
+#h3,
+.pp2 {
+    color: rgb(184, 165, 137);
+}
+#h1 {
+    position: absolute;
+    top: 20%;
+}
+#h2 {
+    position: absolute;
+    top: 50%;
+}
+#h3 {
+    position: absolute;
+    bottom: 5%;
+    text-align: left;
+}
+.pp {
+    position: absolute;
+    text-align: left;
+    width: 100%;
+    top: 10%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.pp:hover {
+    transform: scale(1.05);
+    filter:
+        drop-shadow(0 0 12px rgba(255, 255, 255, 1)) 
+        drop-shadow(0 0 24px rgba(255, 255, 255, 0.9)) 
+        drop-shadow(0 0 40px rgba(255, 233, 120, 0.8));
+    z-index: 10;
+}
+/* 点击再出现 */
+.pp2 {
+    position: absolute;
+    text-align: left;
+    width: 100%;
+    top: 35%;
+    display: none;
+}
+.pp2.show {
+    display: block;
+}
+/* 分栏 */
+#tt1 {
+    top: 5%;
+}
+#tt2 {
+    top: calc(5% + 95% / 7 * 1);
+}
+#tt3 {
+    top: calc(5% + 95% / 7 * 2);
+}
+#tt4 {
+    top: calc(5% + 95% / 7 * 3);
+}
+#tt5 {
+    top: calc(5% + 95% / 7 * 4);
+}
+#tt6 {
+    top: calc(5% + 95% / 7 * 5);
+}
+#tt7 {
+    top: calc(5% + 95% / 7 * 6);
+}
+/* 图标位置大小 */
+#y1{
+    width: 40%;
+    height: 50%;
+    top: 60%;
+    right: 0;
+}
+#y2{
+    width: 40%;
+    height: 50%;
+    top: 63%;
+    right: 0;
+}
+#y3{
+    width: 80%;
+    height: 45%;
+    top: 60%;
+    right: 0;
+}
+#y4{
+    width: 30%;
+    height: 45%;
+    top: 63%;
+    right: 0;
+}
+#y5{
+    width: 60%;
+    height: 48%;
+    top: 60%;
+    right: 0;
+}
+.btn3 {
+    position: absolute;
+    background-color: rgb(202, 209, 215, 0);
+    color: rgb(110, 94, 72);
+    border: none;
+    border-radius: 8px;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 50rem;
+    height: 3%;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+}
+.btn3:hover {
+    background-color: rgba(215, 211, 202, 0.5);
+    transform: scale(1.05);
+}
